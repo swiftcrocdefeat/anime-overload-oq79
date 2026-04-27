@@ -1,4 +1,4 @@
-
+steal the brainrot base premium Script is the best steal the brainrot base Script, featuring custom skins and unlimited stamina. Safe and powerful
 
 
 
